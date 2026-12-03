@@ -1,0 +1,8 @@
+title: Homer Suite
+description: A Directory of 4 Free Windows Programs That Work Alike: DbDo, EdSharp, FileDir and HomerView
+author: Jamal Mazrui
+theme: jekyll-theme-cayman
+markdown: kramdown
+kramdown:
+  input: GFM
+  toc_levels: 2..3
