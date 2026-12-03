@@ -34,7 +34,7 @@ The suite is part of [Homer Apps][p-apps], and everything Homer is listed in [Ho
 ## By the Numbers {#by-the-numbers}
 
 - 4 programs, each with 10 spoken tutorials: 40 in all, running 145 minutes.
-- 100 commands that two or more of the four share, each with the same key and wording wherever it appears.
+- 102 commands that two or more of the four share, each with the same key and wording wherever it appears.
 
 ## What They Share {#what-they-share}
 
