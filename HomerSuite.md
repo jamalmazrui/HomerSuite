@@ -29,6 +29,8 @@ The Homer Suite is four free Windows programs for people who work by keyboard an
 
 Each program teaches itself in spoken tutorials, recorded walks through the program with a screen reader. Each tutorial below links straight to its audio, and each program's transcript holds the text of them all.
 
+To install or update all 4 at once, download [HomerSuite_setup.exe](https://github.com/JamalMazrui/HomerDev/releases/download/homersuite/HomerSuite_setup.exe). It looks at what is on your computer, offers Install, Update or Reinstall for each app, and runs each app's own newest setup program.
+
 The suite is part of [Homer Apps][p-apps], and everything Homer is listed in [Homer Resources][p-resources]. This page's own text and arrangement are available under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 ## By the Numbers {#by-the-numbers}
