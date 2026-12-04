@@ -13,6 +13,7 @@ lang: en
 
 - [Introduction](#introduction)
 - [Install](#install)
+- [Suite Tutorials](#suite-tutorials)
 - [By the Numbers](#by-the-numbers)
 - [What They Share](#what-they-share)
 - [DbDo](#dbdo)
@@ -36,10 +37,28 @@ The suite is part of [Homer Apps][p-apps], and everything Homer is listed in [Ho
 
 To install or update all 4 at once, download [HomerSuite_setup.exe](https://github.com/JamalMazrui/HomerDev/releases/download/homersuite/HomerSuite_setup.exe). It looks at what is on your computer, offers Install, Update or Reinstall for each app, and runs each app's own newest setup program. Each app also has its own installer, linked in its section below.
 
+## Suite Tutorials {#suite-tutorials}
+
+10 spoken walks through the four programs together: the keys they share, the one installer, and a day's work that moves from one program to the next. Start here; each program's own walks below go further.
+
+- [0 - Overview](tutorials/0_Overview.mp3) (2 minutes)
+- [1 - User Interface](tutorials/1_User_Interface.mp3) (5 minutes)
+- [2 - Install the Suite](tutorials/2_Install_the_Suite.mp3) (3 minutes)
+- [3 - Find a File and Finish It](tutorials/3_Find_a_File_and_Finish_It.mp3) (3 minutes)
+- [4 - Keep and Search Records](tutorials/4_Keep_and_Search_Records.mp3) (4 minutes)
+- [5 - Read the Web](tutorials/5_Read_the_Web.mp3) (3 minutes)
+- [6 - Convert Between Formats](tutorials/6_Convert_Between_Formats.mp3) (3 minutes)
+- [7 - Ask the AI on Your Own Computer](tutorials/7_Ask_the_AI_on_Your_Own_Computer.mp3) (3 minutes)
+- [8 - Mark, Play and Copy](tutorials/8_Mark_Play_and_Copy.mp3) (3 minutes)
+- [9 - Conclusion](tutorials/9_Conclusion.mp3) (4 minutes)
+
+[Transcript of all 10](tutorials/Tutorials.htm). [Playlist](tutorials/Tutorials.m3u).
+
 ## By the Numbers {#by-the-numbers}
 
+- 10 spoken tutorials of the suite's own, and below, each program's.
 - 4 programs, each with 10 spoken tutorials: 40 in all, running 145 minutes.
-- 102 commands that two or more of the four share, each with the same key and wording wherever it appears.
+- 103 commands that two or more of the four share, each with the same key and wording wherever it appears.
 
 ## What They Share {#what-they-share}
 

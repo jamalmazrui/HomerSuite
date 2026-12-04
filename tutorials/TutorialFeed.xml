@@ -1,0 +1,104 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>Homer Suite Walkthroughs</title>
+    <link>Tutorials.htm</link>
+    <description>Spoken walks through the Homer Suite: DbDo, EdSharp, FileDir and HomerView together -- the keys they share, one installer for all four, and a day's work that moves from one program to the next. Ten walks, each three to five minutes, in the order a new person meets them.</description>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 04 Dec 2026 04:58:55 +0000</lastBuildDate>
+    <itunes:author>Jamal Mazrui</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="Technology"/>
+    <itunes:owner><itunes:name>Jamal Mazrui</itunes:name><itunes:email>jamal.mazrui@outlook.com</itunes:email></itunes:owner>
+    <item>
+      <title>0 - Overview</title>
+      <description>Nothing is needed; this walk is listened to. Full transcript: Tutorials.htm#0-0-overview</description>
+      <link>Tutorials.htm#0-0-overview</link>
+      <guid isPermaLink="false">homer-tutorial_0_overview</guid>
+      <enclosure url="tutorials/0_Overview.mp3" length="994611" type="audio/mpeg"/>
+      <itunes:duration>00:02:27</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>1 - User Interface</title>
+      <description>DbDo, EdSharp, FileDir and HomerView are installed; FileDir shows the Documents folder. Full transcript: Tutorials.htm#0a-1-user-interface</description>
+      <link>Tutorials.htm#0a-1-user-interface</link>
+      <guid isPermaLink="false">homer-tutorial_1_user_interface</guid>
+      <enclosure url="tutorials/1_User_Interface.mp3" length="1782184" type="audio/mpeg"/>
+      <itunes:duration>00:04:32</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>2 - Install the Suite</title>
+      <description>HomerSuite setup dot exe is downloaded from the Homer Suite page. Full transcript: Tutorials.htm#0b-2-install-the-suite</description>
+      <link>Tutorials.htm#0b-2-install-the-suite</link>
+      <guid isPermaLink="false">homer-tutorial_2_install_the_suite</guid>
+      <enclosure url="tutorials/2_Install_the_Suite.mp3" length="1338249" type="audio/mpeg"/>
+      <itunes:duration>00:03:19</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>3 - Find a File and Finish It</title>
+      <description>FileDir shows the Documents folder, which holds letter dot t x t; EdSharp is installed. Full transcript: Tutorials.htm#0c-3-find-a-file-and-finish-it</description>
+      <link>Tutorials.htm#0c-3-find-a-file-and-finish-it</link>
+      <guid isPermaLink="false">homer-tutorial_3_find_a_file_and_finish_it</guid>
+      <enclosure url="tutorials/3_Find_a_File_and_Finish_It.mp3" length="1368349" type="audio/mpeg"/>
+      <itunes:duration>00:03:28</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>4 - Keep and Search Records</title>
+      <description>DbDo is open on RadioTrail, which comes with it. Full transcript: Tutorials.htm#0d-4-keep-and-search-records</description>
+      <link>Tutorials.htm#0d-4-keep-and-search-records</link>
+      <guid isPermaLink="false">homer-tutorial_4_keep_and_search_records</guid>
+      <enclosure url="tutorials/4_Keep_and_Search_Records.mp3" length="1490491" type="audio/mpeg"/>
+      <itunes:duration>00:03:47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>5 - Read the Web</title>
+      <description>HomerView is open on a news article with a lot of navigation around it. Full transcript: Tutorials.htm#0e-5-read-the-web</description>
+      <link>Tutorials.htm#0e-5-read-the-web</link>
+      <guid isPermaLink="false">homer-tutorial_5_read_the_web</guid>
+      <enclosure url="tutorials/5_Read_the_Web.mp3" length="1292872" type="audio/mpeg"/>
+      <itunes:duration>00:03:12</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>6 - Convert Between Formats</title>
+      <description>FileDir shows a folder holding a Word document and a PDF; EdSharp and DbDo are installed. Full transcript: Tutorials.htm#0f-6-convert-between-formats</description>
+      <link>Tutorials.htm#0f-6-convert-between-formats</link>
+      <guid isPermaLink="false">homer-tutorial_6_convert_between_formats</guid>
+      <enclosure url="tutorials/6_Convert_Between_Formats.mp3" length="1173354" type="audio/mpeg"/>
+      <itunes:duration>00:02:59</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>7 - Ask the AI on Your Own Computer</title>
+      <description>A model was installed with the programs, through Ollama, and FileDir shows a folder with a long report. Full transcript: Tutorials.htm#0g-7-ask-the-ai-on-your-own-computer</description>
+      <link>Tutorials.htm#0g-7-ask-the-ai-on-your-own-computer</link>
+      <guid isPermaLink="false">homer-tutorial_7_ask_the_ai_on_your_own_computer</guid>
+      <enclosure url="tutorials/7_Ask_the_AI_on_Your_Own_Computer.mp3" length="1177898" type="audio/mpeg"/>
+      <itunes:duration>00:02:57</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>8 - Mark, Play and Copy</title>
+      <description>FileDir shows a folder of saved podcast pages, on Access On dot h t m. Full transcript: Tutorials.htm#0h-8-mark-play-and-copy</description>
+      <link>Tutorials.htm#0h-8-mark-play-and-copy</link>
+      <guid isPermaLink="false">homer-tutorial_8_mark_play_and_copy</guid>
+      <enclosure url="tutorials/8_Mark_Play_and_Copy.mp3" length="1262897" type="audio/mpeg"/>
+      <itunes:duration>00:03:13</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>9 - Conclusion</title>
+      <description>Nothing is needed. Full transcript: Tutorials.htm#0i-9-conclusion</description>
+      <link>Tutorials.htm#0i-9-conclusion</link>
+      <guid isPermaLink="false">homer-tutorial_9_conclusion</guid>
+      <enclosure url="tutorials/9_Conclusion.mp3" length="1352172" type="audio/mpeg"/>
+      <itunes:duration>00:03:30</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
