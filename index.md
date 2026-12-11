@@ -57,7 +57,7 @@ To install or update all 4 at once, download [HomerSuite_setup.exe](https://gith
 ## By the Numbers {#by-the-numbers}
 
 - 10 spoken tutorials of the suite's own, and below, each program's.
-- 4 programs, each with 10 spoken tutorials: 40 in all, running 145 minutes.
+- 4 programs, each with 10 spoken tutorials: 40 in all, running 146 minutes.
 - 103 commands that two or more of the four share, each with the same key and wording wherever it appears.
 
 ## What They Share {#what-they-share}
@@ -111,7 +111,7 @@ An editor for text and program code, in use since 2007, that speaks the result o
 - [6 - Write Code](https://github.com/JamalMazrui/EdSharp/raw/master/help/tutorials/6_Write_Code.mp3) (3 minutes)
 - [7 - Ask the AI on Your Own Computer](https://github.com/JamalMazrui/EdSharp/raw/master/help/tutorials/7_Ask_the_AI_on_Your_Own_Computer.mp3) (3 minutes)
 - [8 - Do Math](https://github.com/JamalMazrui/EdSharp/raw/master/help/tutorials/8_Do_Math.mp3) (4 minutes)
-- [9 - Conclusion](https://github.com/JamalMazrui/EdSharp/raw/master/help/tutorials/9_Conclusion.mp3) (4 minutes)
+- [9 - Conclusion](https://github.com/JamalMazrui/EdSharp/raw/master/help/tutorials/9_Conclusion.mp3) (5 minutes)
 
 [Transcript of all 10](https://github.com/JamalMazrui/EdSharp/blob/master/help/Tutorials.md)
 
