@@ -57,7 +57,7 @@ To install or update all 4 at once, download [HomerSuite_setup.exe](https://gith
 ## By the Numbers {#by-the-numbers}
 
 - 10 spoken tutorials of the suite's own, and below, each program's.
-- 4 programs, each with 10 spoken tutorials: 40 in all, running 146 minutes.
+- 4 programs, each with 10 spoken tutorials: 40 in all, running 147 minutes.
 - 103 commands that two or more of the four share, each with the same key and wording wherever it appears.
 
 ## What They Share {#what-they-share}
@@ -132,7 +132,7 @@ Manages files and folders by typed command rather than by mouse, in use since 20
 - [6 - Rename Files to What Is Inside](https://github.com/JamalMazrui/FileDir/raw/master/help/tutorials/6_Rename_Files_to_What_Is_Inside.mp3) (4 minutes)
 - [7 - Convert Between Formats](https://github.com/JamalMazrui/FileDir/raw/master/help/tutorials/7_Convert_Between_Formats.mp3) (3 minutes)
 - [8 - Ask About a File](https://github.com/JamalMazrui/FileDir/raw/master/help/tutorials/8_Ask_About_a_File.mp3) (4 minutes)
-- [9 - Conclusion](https://github.com/JamalMazrui/FileDir/raw/master/help/tutorials/9_Conclusion.mp3) (4 minutes)
+- [9 - Conclusion](https://github.com/JamalMazrui/FileDir/raw/master/help/tutorials/9_Conclusion.mp3) (5 minutes)
 
 [Transcript of all 10](https://github.com/JamalMazrui/FileDir/blob/master/help/Tutorials.md)
 
