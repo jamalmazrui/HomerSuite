@@ -57,7 +57,7 @@ To install or update all 4 at once, download [HomerSuite_setup.exe](https://gith
 ## By the Numbers {#by-the-numbers}
 
 - 10 spoken tutorials of the suite's own, and below, each program's.
-- 4 programs, each with 10 spoken tutorials: 40 in all, running 147 minutes.
+- 4 programs, each with 10 spoken tutorials: 40 in all, running 149 minutes.
 - 103 commands that two or more of the four share, each with the same key and wording wherever it appears.
 
 ## What They Share {#what-they-share}
@@ -90,7 +90,7 @@ Manages SQLite, Access, Excel and other databases from the keyboard, as Windows 
 - [6 - Explore Music](https://github.com/JamalMazrui/DbDo/raw/main/help/tutorials/6_Explore_Music.mp3) (4 minutes)
 - [7 - Search a Library](https://github.com/JamalMazrui/DbDo/raw/main/help/tutorials/7_Search_a_Library.mp3) (5 minutes)
 - [8 - Analyze a Dataset](https://github.com/JamalMazrui/DbDo/raw/main/help/tutorials/8_Analyze_a_Dataset.mp3) (5 minutes)
-- [9 - Conclusion](https://github.com/JamalMazrui/DbDo/raw/main/help/tutorials/9_Conclusion.mp3) (3 minutes)
+- [9 - Conclusion](https://github.com/JamalMazrui/DbDo/raw/main/help/tutorials/9_Conclusion.mp3) (5 minutes)
 
 [Transcript of all 10](https://github.com/JamalMazrui/DbDo/blob/main/help/Tutorials.md)
 
