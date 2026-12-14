@@ -1,7 +1,7 @@
 ---
 title: "Homer Suite"
 subtitle: "A Directory of 4 Free Windows Programs That Work Alike: DbDo, EdSharp, FileDir and HomerView"
-description: "Four free Windows programs for screen reader users -- a database manager, a text editor, a file manager and a web page reader -- that share their keys, speech, dialogs and help, with links to each one's spoken tutorials."
+description: "Four free Windows programs for screen reader users that work alike: manage and query data with DbDo, create and edit documents with EdSharp, navigate files and directories with FileDir, and browse and view pages with HomerView, with links to each one's spoken tutorials."
 author: "Jamal Mazrui"
 date: "December 2026"
 license: "CC BY-SA 4.0"
@@ -27,7 +27,14 @@ lang: en
 
 ## Introduction {#introduction}
 
-The Homer Suite is four free Windows programs for people who work by keyboard and screen reader: **DbDo** for databases, **EdSharp** for text and code, **FileDir** for files and folders, and **HomerView** for web pages. Each does its own job, but they are built on one kit, so they share keys, speech, dialogs and help. What you learn in one, you already know in the others.
+The Homer Suite is four free Windows programs for people who work by keyboard and screen reader, by ear or by touch:
+
+- **Manage and query data** with [DbDo](#dbdo).
+- **Create and edit documents** with [EdSharp](#edsharp).
+- **Navigate files and directories** with [FileDir](#filedir).
+- **Browse and view pages** with [HomerView](#homerview).
+
+Each does its own job, but they are built on one kit, so they share keys, speech, dialogs and help. What you learn in one, you already know in the others.
 
 Each program teaches itself in spoken tutorials, recorded walks through the program with a screen reader. Each tutorial below links straight to its audio, and each program's transcript holds the text of them all.
 

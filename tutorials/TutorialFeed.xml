@@ -5,7 +5,7 @@
     <link>Tutorials.htm</link>
     <description>Spoken walks through the Homer Suite: DbDo, EdSharp, FileDir and HomerView together -- the keys they share, one installer for all four, and a day's work that moves from one program to the next. Ten walks, each three to five minutes, in the order a new person meets them.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 04:58:55 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 03:58:43 +0000</lastBuildDate>
     <itunes:author>Jamal Mazrui</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Technology"/>
@@ -15,8 +15,8 @@
       <description>Nothing is needed; this walk is listened to. Full transcript: Tutorials.htm#0-0-overview</description>
       <link>Tutorials.htm#0-0-overview</link>
       <guid isPermaLink="false">homer-tutorial_0_overview</guid>
-      <enclosure url="tutorials/0_Overview.mp3" length="994611" type="audio/mpeg"/>
-      <itunes:duration>00:02:27</itunes:duration>
+      <enclosure url="tutorials/0_Overview.mp3" length="1016735" type="audio/mpeg"/>
+      <itunes:duration>00:02:30</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
