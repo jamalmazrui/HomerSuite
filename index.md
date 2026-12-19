@@ -64,7 +64,7 @@ To install or update all 4 at once, download [HomerSuite_setup.exe](https://gith
 ## By the Numbers {#by-the-numbers}
 
 - 10 spoken tutorials of the suite's own, and below, each program's.
-- 4 programs, each with 10 spoken tutorials: 40 in all, running 149 minutes.
+- 4 programs, each with 10 spoken tutorials: 40 in all, running 154 minutes.
 - 103 commands that two or more of the four share, each with the same key and wording wherever it appears.
 
 ## What They Share {#what-they-share}
@@ -132,20 +132,20 @@ Manages files and folders by typed command rather than by mouse, in use since 20
 
 - [0 - Overview](https://github.com/JamalMazrui/FileDir/raw/master/help/tutorials/0_Overview.mp3) (3 minutes)
 - [1 - User Interface](https://github.com/JamalMazrui/FileDir/raw/master/help/tutorials/1_User_Interface.mp3) (5 minutes)
-- [2 - Install and Launch](https://github.com/JamalMazrui/FileDir/raw/master/help/tutorials/2_Install_and_Launch.mp3) (3 minutes)
+- [2 - Install and Launch](https://github.com/JamalMazrui/FileDir/raw/master/help/tutorials/2_Install_and_Launch.mp3) (4 minutes)
 - [3 - Open a Folder and Find a File](https://github.com/JamalMazrui/FileDir/raw/master/help/tutorials/3_Open_a_Folder_and_Find_a_File.mp3) (3 minutes)
 - [4 - Mark Files and Copy Them](https://github.com/JamalMazrui/FileDir/raw/master/help/tutorials/4_Mark_Files_and_Copy_Them.mp3) (3 minutes)
 - [5 - Play a Page's Media in the Homer Player](https://github.com/JamalMazrui/FileDir/raw/master/help/tutorials/5_Play_a_Pages_Media_in_the_Homer_Player.mp3) (4 minutes)
-- [6 - Rename Files to What Is Inside](https://github.com/JamalMazrui/FileDir/raw/master/help/tutorials/6_Rename_Files_to_What_Is_Inside.mp3) (4 minutes)
-- [7 - Convert Between Formats](https://github.com/JamalMazrui/FileDir/raw/master/help/tutorials/7_Convert_Between_Formats.mp3) (3 minutes)
-- [8 - Ask About a File](https://github.com/JamalMazrui/FileDir/raw/master/help/tutorials/8_Ask_About_a_File.mp3) (4 minutes)
+- [6 - Clean Up a Downloads Folder](https://github.com/JamalMazrui/FileDir/raw/master/help/tutorials/6_Clean_Up_a_Downloads_Folder.mp3) (5 minutes)
+- [7 - Convert and Combine Documents](https://github.com/JamalMazrui/FileDir/raw/master/help/tutorials/7_Convert_and_Combine_Documents.mp3) (5 minutes)
+- [8 - Ask About Files and Pictures](https://github.com/JamalMazrui/FileDir/raw/master/help/tutorials/8_Ask_About_Files_and_Pictures.mp3) (5 minutes)
 - [9 - Conclusion](https://github.com/JamalMazrui/FileDir/raw/master/help/tutorials/9_Conclusion.mp3) (5 minutes)
 
 [Transcript of all 10](https://github.com/JamalMazrui/FileDir/blob/master/help/Tutorials.md)
 
 ## HomerView {#homerview}
 
-An NVDA add-on, with JAWS support in progress, that asks Microsoft Edge directly what is on a web page: counts of headings and links, accessibility problems, where a link really goes, and the main article without the clutter.
+A companion for reading the web with JAWS or NVDA alike, driving its own copy of Microsoft Edge to answer what a screen reader alone cannot: counts of headings and links, accessibility problems, where a link really goes, the main article without the clutter, and every document a page offers.
 
 [Project page](https://github.com/JamalMazrui/HomerView). [Installer](https://github.com/JamalMazrui/HomerView/releases/latest/download/HomerView_setup.exe).
 

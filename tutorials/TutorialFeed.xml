@@ -5,7 +5,7 @@
     <link>Tutorials.htm</link>
     <description>Spoken walks through the Homer Suite: DbDo, EdSharp, FileDir and HomerView together -- the keys they share, one installer for all four, and a day's work that moves from one program to the next. Ten walks, each three to five minutes, in the order a new person meets them.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 03:58:43 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 04:37:30 +0000</lastBuildDate>
     <itunes:author>Jamal Mazrui</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Technology"/>
@@ -69,8 +69,8 @@
       <description>FileDir shows a folder holding a Word document and a PDF; EdSharp and DbDo are installed. Full transcript: Tutorials.htm#0f-6-convert-between-formats</description>
       <link>Tutorials.htm#0f-6-convert-between-formats</link>
       <guid isPermaLink="false">homer-tutorial_6_convert_between_formats</guid>
-      <enclosure url="tutorials/6_Convert_Between_Formats.mp3" length="1173354" type="audio/mpeg"/>
-      <itunes:duration>00:02:59</itunes:duration>
+      <enclosure url="tutorials/6_Convert_Between_Formats.mp3" length="1276428" type="audio/mpeg"/>
+      <itunes:duration>00:03:13</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
