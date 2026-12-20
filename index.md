@@ -64,7 +64,7 @@ To install or update all 4 at once, download [HomerSuite_setup.exe](https://gith
 ## By the Numbers {#by-the-numbers}
 
 - 10 spoken tutorials of the suite's own, and below, each program's.
-- 4 programs, each with 10 spoken tutorials: 40 in all, running 154 minutes.
+- 4 programs, each with 10 spoken tutorials: 40 in all, running 155 minutes.
 - 103 commands that two or more of the four share, each with the same key and wording wherever it appears.
 
 ## What They Share {#what-they-share}
@@ -158,7 +158,7 @@ A companion for reading the web with JAWS or NVDA alike, driving its own copy of
 - [4 - Decide Whether to Follow a Link](https://github.com/JamalMazrui/HomerView/raw/main/help/tutorials/4_Decide_Whether_to_Follow_a_Link.mp3) (3 minutes)
 - [5 - Find Things](https://github.com/JamalMazrui/HomerView/raw/main/help/tutorials/5_Find_Things.mp3) (3 minutes)
 - [6 - Select and Copy a Passage](https://github.com/JamalMazrui/HomerView/raw/main/help/tutorials/6_Select_and_Copy_a_Passage.mp3) (3 minutes)
-- [7 - Gather Files from a Page](https://github.com/JamalMazrui/HomerView/raw/main/help/tutorials/7_Gather_Files_from_a_Page.mp3) (3 minutes)
+- [7 - Gather Files from a Page](https://github.com/JamalMazrui/HomerView/raw/main/help/tutorials/7_Gather_Files_from_a_Page.mp3) (4 minutes)
 - [8 - Check Accessibility](https://github.com/JamalMazrui/HomerView/raw/main/help/tutorials/8_Check_Accessibility.mp3) (4 minutes)
 - [9 - Conclusion](https://github.com/JamalMazrui/HomerView/raw/main/help/tutorials/9_Conclusion.mp3) (2 minutes)
 
