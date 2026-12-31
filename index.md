@@ -1,7 +1,7 @@
 ---
 title: "Homer Suite"
-subtitle: "A Directory of 4 Free Windows Programs That Work Alike: DbDo, EdSharp, FileDir and HomerView"
-description: "Four free Windows programs for screen reader users that work alike: manage and query data with DbDo, create and edit documents with EdSharp, navigate files and directories with FileDir, and browse and view pages with HomerView, with links to each one's spoken tutorials."
+subtitle: "A Directory of 4 Free Productivity Apps for Screen Reader Users: DbDo, EdSharp, FileDir and HomerView"
+description: "Four free, open source Windows apps for screen reader users that work alike: manage and query data with DbDo, create and edit documents with EdSharp, navigate files and directories with FileDir, and browse and view pages with HomerView, with links to each one's spoken tutorials."
 author: "Jamal Mazrui"
 date: "December 2026"
 license: "CC BY-SA 4.0"
@@ -27,16 +27,16 @@ lang: en
 
 ## Introduction {#introduction}
 
-The Homer Suite is four free Windows programs for people who work by keyboard and screen reader, by ear or by touch:
+Homer Suite is a set of sophisticated, open source apps designed to optimize productivity by blind users of Windows. Four apps work consistently in the suite, enabling friendly and efficient productivity from the keyboard, across a wide range of tasks that may be executed for purposes of education, employment, or independent living. The rich feature set is a culmination of decades of design and development work, incorporating feedback and suggestions from many years of user experience.
+
+In brief, by ear or by touch, you can:
 
 - **Manage and query data** with [DbDo](#dbdo).
 - **Create and edit documents** with [EdSharp](#edsharp).
 - **Navigate files and directories** with [FileDir](#filedir).
 - **Browse and view pages** with [HomerView](#homerview).
 
-Each does its own job, but they are built on one kit, so they share keys, speech, dialogs and help. What you learn in one, you already know in the others.
-
-Each program teaches itself in spoken tutorials, recorded walks through the program with a screen reader. Each tutorial below links straight to its audio, and each program's transcript holds the text of them all.
+Each app comes with a set of ten five-minute tutorials, spoken walks through it with a screen reader. Each tutorial below links straight to its audio, and each app's transcript holds the text of them all.
 
 The suite is part of [Homer Apps][p-apps], and everything Homer is listed in [Homer Resources][p-resources]. This page's own text and arrangement are available under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
@@ -46,7 +46,7 @@ To install or update all 4 at once, download [HomerSuite_setup.exe](https://gith
 
 ## Suite Tutorials {#suite-tutorials}
 
-10 spoken walks through the four programs together: the keys they share, the one installer, and a day's work that moves from one program to the next. Start here; each program's own walks below go further.
+10 spoken walks through the four apps together: the keys they share, the one installer, and a day's work that moves from one app to the next. Start here; each app's own walks below go further.
 
 - [0 - Overview](tutorials/0_Overview.mp3) (2 minutes)
 - [1 - User Interface](tutorials/1_User_Interface.mp3) (5 minutes)
@@ -63,26 +63,28 @@ To install or update all 4 at once, download [HomerSuite_setup.exe](https://gith
 
 ## By the Numbers {#by-the-numbers}
 
-- 10 spoken tutorials of the suite's own, and below, each program's.
-- 4 programs, each with 10 spoken tutorials: 40 in all, running 155 minutes.
+- 10 spoken tutorials of the suite's own, and below, each app's.
+- 4 apps, each with 10 spoken tutorials: 40 in all, running 155 minutes.
 - 103 commands that two or more of the four share, each with the same key and wording wherever it appears.
 
 ## What They Share {#what-they-share}
 
-A few of the things that work the same in all four, or in all that have the need, in alphabetical order:
+Throughout Homer Suite, common commands have the same names and hotkeys, including those related to navigating windows, selecting items, searching for text, and updating to the latest release. Global hotkeys can describe the purpose of the current control or window context. What you learn in one app, you already know in the others.
+
+Here are a few of the things that work alike, in alphabetical order:
 
 - **Commands found by name.** Alt+F10, the Alternate Menu, lists every command with its key, so you can search for a command whose key you forget.
 - **Dialogs alike.** OK, Cancel and Help sit in the same order; Control+Enter means OK and F1 means Help from any control.
 - **Help on demand.** Control+F1 turns on the Key Describer: then a key says what it would do instead of doing it.
 - **Local AI.** In DbDo, EdSharp and FileDir, F12 asks the AI model on your own computer, so nothing leaves it.
-- **One key, one meaning.** A shared command has the same key in each program: F3 repeats your last search, forward, in all four.
-- **Speech from your own screen reader.** Each program speaks through JAWS or NVDA directly, in your voice and settings, and through a Windows notification for Narrator and others.
+- **One key, one meaning.** A shared command has the same key in each app: F3 repeats your last search, forward, in all four.
+- **Speech from your own screen reader.** Each app speaks through JAWS or NVDA directly, in your voice and settings, and through a Windows notification for Narrator and others.
 - **The same documents.** Each has a ReadMe, a full guide, a list of hotkeys and a history of changes, in HTML and Markdown.
 - **Updates in one key.** F11 downloads and installs the newest version (Control+F11 in HomerView, since F11 is the browser's).
 
 ## DbDo {#dbdo}
 
-Manages SQLite, Access, Excel and other databases from the keyboard, as Windows lists you move through cell by cell, or at a dot prompt for commands and SQL. Template databases start you off, and the [DbDo Library](https://JamalMazrui.github.io/DbDoLibrary/) offers more to download.
+Manage data in relational databases, with features for querying, importing, exporting, scripting, and reporting information, including dedicated support for field types of text, numeric, time, url, and Markdown. Several template databases are built in, such as for tracking a job search, music library, or bookshelf, and the [DbDo Library](https://JamalMazrui.github.io/DbDoLibrary/) offers many more, such as a recipe collection.
 
 [Project page](https://github.com/JamalMazrui/DbDo). [Installer](https://github.com/JamalMazrui/DbDo/releases/latest/download/DbDo_setup.exe).
 
@@ -103,7 +105,7 @@ Manages SQLite, Access, Excel and other databases from the keyboard, as Windows 
 
 ## EdSharp {#edsharp}
 
-An editor for text and program code, in use since 2007, that speaks the result of each command, with snippets, structured text, math and scripting add-ins.
+Create documents in popular formats including Word documents (.docx), Excel workbooks (.xlsx), PowerPoint presentations (.pptx), Portable Document Format (.pdf), and Markdown (.md). Markdown is the native format of EdSharp, and every import and export to and from that format has been optimized to use the best tools and techniques available, prioritizing the accessibility and usability of each conversion.
 
 [Project page](https://github.com/JamalMazrui/EdSharp). [Installer](https://github.com/JamalMazrui/EdSharp/releases/latest/download/EdSharp_Setup.exe).
 
@@ -124,7 +126,7 @@ An editor for text and program code, in use since 2007, that speaks the result o
 
 ## FileDir {#filedir}
 
-Manages files and folders by typed command rather than by mouse, in use since 2006: marking, copying, renaming, zipping, converting and playing them.
+Navigate drives and directories of your computer, with convenient hotkeys for searching, sorting, and filtering the list of files and folders in various ways. Additional features, beyond Windows File Explorer, include saying the content of any file type, without moving keyboard focus; converting files to a different format with batch operations; identifying duplicate files for deletion; and playing any audiovisual media in a flexible dialog, with hotkeys for navigating and recording content.
 
 [Project page](https://github.com/JamalMazrui/FileDir). [Installer](https://github.com/JamalMazrui/FileDir/releases/latest/download/FileDir_setup.exe).
 
@@ -145,7 +147,7 @@ Manages files and folders by typed command rather than by mouse, in use since 20
 
 ## HomerView {#homerview}
 
-A companion for reading the web with JAWS or NVDA alike, driving its own copy of Microsoft Edge to answer what a screen reader alone cannot: counts of headings and links, accessibility problems, where a link really goes, the main article without the clutter, and every document a page offers.
+Browse files of almost any type including EPUB, PDF, PowerPoint, and Excel formats, which are auto-converted to a virtual web page, with many enhancements to existing screen reader features in a browser. Features, supported in both JAWS and NVDA, include reporting on the accessibility of any page, downloading files from it, or extracting its main content for reading.
 
 [Project page](https://github.com/JamalMazrui/HomerView). [Installer](https://github.com/JamalMazrui/HomerView/releases/latest/download/HomerView_setup.exe).
 
